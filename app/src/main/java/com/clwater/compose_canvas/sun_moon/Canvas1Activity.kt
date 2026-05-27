@@ -44,10 +44,10 @@ class Canvas1Activity : ComponentActivity() {
      */
     class NightStar {
         // position and radius
-        var x = mutableStateOf(0f)
-        var y = mutableStateOf(0f)
-        var radius = mutableStateOf(0f)
-        var alpha = mutableStateOf(0f)
+        var x = mutableFloatStateOf(0f)
+        var y = mutableFloatStateOf(0f)
+        var radius = mutableFloatStateOf(0f)
+        var alpha = mutableFloatStateOf(0f)
         var status = mutableStateOf(NightStarStatus.Start)
     }
 
